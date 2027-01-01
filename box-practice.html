@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Box practice</title>
+  <style>
+    .box {
+      width: 200px;
+      padding: 20px;
+      border: 5px solid #1e66c9;
+      margin: 20px;
+      background-color: #ffc21a;
+    }
+    .a { box-sizing: content-box; }  /* মোট width 250px */
+    .b { box-sizing: border-box; }   /* মোট width 200px */
+    .parent {
+      width: 400px;
+      font-size: 20px;
+      border: 2px solid gray;
+      margin: 20px;
+    }
+    .child {
+      box-sizing: border-box;
+      width: 50%;            /* parent-এর 50% = 200px */
+      padding: 1em;          /* 20px */
+      margin: 0 auto 1rem;   /* auto = মাঝখানে, 1rem = 16px */
+      background-color: #e6f1fb;
+    }
+  </style>
+</head>
+<body>
+  <div class="box a">content-box</div>
+  <div class="box b">border-box</div>
+  <div class="parent">
+    <div class="child">Units practice</div>
+  </div>
+</body>
+</html>

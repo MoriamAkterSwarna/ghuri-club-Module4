@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grid practice</title>
+  <style>
+    .layout {
+      border: 2px solid gray;
+      display: grid;
+      grid-template-columns: 200px 200px 200px;  /* তারপর বদলে: 1fr 2fr 1fr */
+      /* তারপর বদলে: repeat(3, 1fr) */
+      gap: 12px;
+    }
+    .item {
+      padding: 20px;
+      color: white;
+      background-color: #1e66c9;
+      border: 1px solid white;
+    }
+    .header, .footer {
+      grid-column: 1 / -1;
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <div class="item header">Header</div>
+    <div class="item">Menu</div>
+    <div class="item">Content</div>
+    <div class="item">Ads</div>
+    <div class="item footer">Footer</div>
+  </div>
+</body>
+</html>
